@@ -1,12 +1,14 @@
 import React from 'react'
 import HomeLayIndiaWebsite from './HomeLayIndiaWebsite'
 import BloodSync from './Bloodsync'
+import Codentrixx from './Codentrixx'
 
 const App = () => {
   return (
     <div>
-      {/* <HomeLayIndiaWebsite/> */}
-      <BloodSync/>
+      <HomeLayIndiaWebsite/>
+      {/* <BloodSync/> */}
+      {/* <Codentrixx/> */}
     </div>
   )
 }
